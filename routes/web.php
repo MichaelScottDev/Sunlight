@@ -36,6 +36,51 @@ Route::get('/episode-7', function () {
     return view('welcome-au-ep7');
 });
 
+Route::get('/episode-8', function () {
+    return view('welcome-au-ep8');
+});
+
+Route::get('/episode-8-staging', function () {
+    return view('welcome-au-ep8-staging');
+});
+
+Route::get('/episode-9', function () {
+    return view('welcome-au-ep9');
+});
+
+Route::get('/episode-10', function () {
+    return view('welcome-au-ep10');
+});
+
+Route::get('/episode-11', function () {
+    return view('welcome-au-ep11');
+});
+
+Route::get('/episode-12', function () {
+    return view('welcome-au-ep12');
+});
+
+Route::get('/episode-13', function () {
+    return view('welcome-au-ep13');
+});
+
+// Pamphlet shorthands: /ep5 -> /episode-5, etc.
+// Redirects to the full URL so there's one canonical address per episode.
+// Works automatically for future episodes as soon as their view exists.
+Route::get('/ep{n}', function ($n) {
+    $n = (int) $n;
+
+    if ($n === 1) {
+        return redirect('/', 301);
+    }
+
+    if (view()->exists("welcome-au-ep{$n}")) {
+        return redirect("/episode-{$n}", 301);
+    }
+
+    abort(404);
+})->where('n', '[0-9]+');
+
 // Legacy preview permalink — kept as a redirect so any shared link still works,
 // now that Episode 5 is public at /episode-5.
 Route::get('/preview/ep5-uTVroHn9W-li', function () {
