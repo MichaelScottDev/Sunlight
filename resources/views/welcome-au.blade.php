@@ -200,6 +200,12 @@
         .sq-success-word{font-family:'Bebas Neue',sans-serif;font-size:60px;color:#c8372d;letter-spacing:5px;display:block;margin-bottom:12px}
         #sq-success-state p{font-family:'Instrument Serif',serif;font-size:17px;color:#5a5045;font-style:italic;line-height:1.75}
         @media(max-width:520px){.sq-grid2{grid-template-columns:1fr}.sq-form-footer{flex-direction:column;align-items:stretch}#sq-submit-btn{width:100%;text-align:center}}
+        @keyframes pulse-dot{0%,100%{opacity:1}50%{opacity:0.35}}
+        .pulse-dot{animation:pulse-dot 1.8s ease-in-out infinite}
+        @keyframes pop-in{from{opacity:0;transform:translateY(16px) scale(0.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+        .pop-in{animation:pop-in .4s ease both}
+        @keyframes fade-in{from{opacity:0}to{opacity:1}}
+        .fade-in{animation:fade-in .3s ease both}
     </style>
 </head>
 <body class="bg-ink text-paper font-mono overflow-x-hidden" style="background-color:#0c0804;background-image:linear-gradient(160deg,rgba(139,60,14,0.07) 0%,transparent 40%,rgba(61,122,74,0.04) 100%)">
@@ -5997,6 +6003,106 @@ document.querySelectorAll('.reveal').forEach(function(el){obs.observe(el);});
         </div>
     </div>
 </footer>
+
+<!-- ══════════════════════════════════════════════════════════════
+     EPISODE POPUP — WIDE  · Episode 15
+══════════════════════════════════════════════════════════════ -->
+<div id="episodePopup" data-episode="ep-15" class="fixed inset-0 z-[80] hidden items-center justify-center p-4">
+
+  <div data-popup-backdrop class="fade-in absolute inset-0 bg-black/80 backdrop-blur-sm"></div>
+
+  <div role="dialog" aria-modal="true" aria-labelledby="popupHeadline"
+       class="pop-in relative z-10 max-h-[90vh] w-full max-w-3xl overflow-y-auto rounded-2xl border border-line bg-surface shadow-2xl shadow-black/60">
+
+    <button type="button" data-popup-close aria-label="Close"
+            class="absolute right-3 top-3 z-20 flex h-8 w-8 items-center justify-center rounded-full bg-black/50 text-paper backdrop-blur transition hover:bg-black/70 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold">
+      <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2">
+
+      <a href="/episode-15" class="relative flex items-center justify-center bg-[#17181B] px-4 pb-12 pt-5 sm:px-5">
+        <img src="https://sunlightquest.s3.ap-southeast-2.amazonaws.com/episode_15/sunlight_quest_portraits.jpg" alt="Sunlight.Quest portraits — Episode 15" class="max-h-72 w-full object-contain sm:max-h-80">
+        <span class="absolute bottom-3 left-4 inline-flex items-center gap-2 rounded-full px-3 py-1 font-mono text-[10px] uppercase tracking-widest text-white" style="background:#B4231A">
+          <span class="pulse-dot h-1.5 w-1.5 rounded-full bg-white"></span> New episode alert
+        </span>
+      </a>
+
+      <div class="flex flex-col justify-center p-7 md:p-9">
+        <div class="flex flex-wrap items-center gap-3">
+          <p class="font-mono kicker text-xs uppercase text-gold">Turf War Escalates | Episode 15 |</p>
+          <span class="rounded-full px-3 py-1 font-mono text-[11px] uppercase tracking-wider text-paper" style="background:#B4231A">White Tax in Redbank Plains</span>
+        </div>
+        <h2 id="popupHeadline" class="mt-3 font-display text-2xl uppercase leading-none text-paper md:text-3xl">
+          Sudanese Gang Rapes, Friendly Ice Dealer Snitch Hits, Officeworks Racism and ACCC Fines, Police Blind Eyes, Muslim Shady Developers, Indians and Asians In Council Stealing White Man Land - ABC and Media Spin on Sunlight.Quest
+        </h2>
+        <p class="mt-4 font-serif text-base italic leading-relaxed text-gold">
+          Sunlight.Quest Stops ABC from Purging History, Courier Mail Gets QLD Police Leaks and Does an AI Job on My Head - The Haters are Shape Shifting While Being Watched for their Movements
+        </p>
+        <p class="mt-4 font-serif text-base leading-relaxed text-paper/70">
+          Cops try to turn a blind eye on Sunlight.Quest and FAIL, Officeworks in Southport Tries to get Me Jacked up and FAILS, Ali the Friendly Ice Dealer Learns the Consequences of the Snitch Life, Sunlight.Quest Learns Some of these Mulsims are F*cked and Are Plotting with the Indians and Asians with the White Police and FAIL, Ken the Barber from Baghdad Is Fined for Infidel Music by OneMusic and Charges a $5 White Tax on Mr. Watson
+        </p>
+
+        <div class="mt-7 flex flex-wrap items-center gap-4">
+          <a href="/episode-15"
+             class="inline-flex items-center gap-2 rounded-md bg-gold px-6 py-3 font-mono text-sm font-medium uppercase tracking-wider text-ink transition hover:bg-gold/85 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-surface">
+            Read the episode <span aria-hidden="true">→</span>
+          </a>
+          <button type="button" data-popup-close class="font-mono text-xs uppercase tracking-wide text-paper/50 transition hover:text-paper">
+            Maybe later
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script>
+  (function () {
+    var popup = document.getElementById('episodePopup');
+    if (!popup) return;
+
+    var id = popup.getAttribute('data-episode');
+    var KEY = 'sq_episode_popup_seen';
+    var SHOW_DELAY = 600;
+    var lastFocus = null;
+
+    function seen() {
+      try { return (JSON.parse(localStorage.getItem(KEY) || '[]')).indexOf(id) !== -1; }
+      catch (e) { return false; }
+    }
+    function remember() {
+      try {
+        var list = JSON.parse(localStorage.getItem(KEY) || '[]');
+        if (list.indexOf(id) === -1) { list.push(id); localStorage.setItem(KEY, JSON.stringify(list)); }
+      } catch (e) { /* private mode — just won't persist */ }
+    }
+    function open() {
+      lastFocus = document.activeElement;
+      popup.classList.remove('hidden');
+      popup.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+      var closeBtn = popup.querySelector('[data-popup-close]');
+      if (closeBtn) closeBtn.focus();
+    }
+    function close() {
+      popup.classList.add('hidden');
+      popup.classList.remove('flex');
+      document.body.style.overflow = '';
+      remember();
+      if (lastFocus && lastFocus.focus) lastFocus.focus();
+    }
+
+    if (!seen()) { window.setTimeout(open, SHOW_DELAY); }
+
+    popup.querySelectorAll('[data-popup-close]').forEach(function (b) { b.addEventListener('click', close); });
+    popup.querySelector('[data-popup-backdrop]').addEventListener('click', close);
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && popup.classList.contains('flex')) close();
+    });
+  })();
+</script>
 
 </body>
 </html>

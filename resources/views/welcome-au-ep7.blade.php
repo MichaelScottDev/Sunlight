@@ -509,13 +509,119 @@
 </section>
 
 <!-- ══════════════════════════════════════════════════════════════
-     SECTION 7 · THE POLITICAL TAUNT (CALL EXCHANGE) — UPDATED WITH ALBANESE PHOTO
+     SECTION 6 · CROCODILE TEARS
+══════════════════════════════════════════════════════════════ -->
+<section class="bg-ink px-6 py-16 md:py-20 lg:px-8">
+  <div class="mx-auto max-w-4xl">
+    <div class="border-t border-line pt-12">
+      <p class="font-mono kicker text-xs uppercase text-gold">06 · Crocodile Tears</p>
+      <h2 class="mt-4 font-display h-display text-5xl uppercase text-paper md:text-7xl">A Man Raises His Voice In Protest of Injustice</h2>
+      <p class="mt-3 font-quote text-2xl italic text-gold md:text-3xl">Woman Card Failed</p>
+    </div>
+
+    <figure class="mt-10 rounded-lg border border-line bg-surface overflow-hidden">
+      <img src="https://sunlightquest.s3.ap-southeast-2.amazonaws.com/episode_15/raising_voice_fear_life.jpg" alt="Brisbane Magistrates Court — Adam stands up, the DPP barrister cries crocodile tears, and the Woman’s Card is declined" class="w-full h-auto object-contain" loading="lazy" />
+      <figcaption class="border-t border-line px-4 py-3 font-mono text-xs uppercase tracking-wider text-muted">
+        Brisbane Magistrates Court · the Woman’s Card comes back declined
+      </figcaption>
+    </figure>
+
+    <div class="mt-10 space-y-6 font-serif text-lg leading-relaxed text-muted md:text-xl">
+      <p>
+        So the DPP got a Barrister to appear for their mention at Brisbane Magistrate’s Court on this matter — as Adam started to protest some of the injustices which have been brought forward — amongst others the fact that AFSA had accessed his Equifax credit report to point out his default with Complete Credit Acquisitions Pty. Ltd. (even though that default was cleared) — and pointed out this was illegal the Barrister for the DPP went into crocodile tear mode.
+      </p>
+      <p>
+        Apparently Adam spoke a bit too loudly in protest and this traumatised her — as she started pleading with the Magistrate that she is in fear for her life (even though Adam made no threat). As the crocodile tears started to fall and she swiped her Woman Card it came back declined — as the Magistrate said that sometimes a man raises his voice and to proceed.
+      </p>
+      <p>
+        The male Barristers at the back started raising their fists in support (maybe slightly exaggerated). Just a reminder if you are a woman and are planning on dropping crocodile tears in Court and say that you fear for your life — you must have a credible threat and a man raising his voice at injustice is not a credible threat — especially when you’re part of the DPP that brought this malicious bullshit charge in the first place — and allowed AFSA to access this man’s credit report illegally in contravention of the Credit Act.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════════
+     SECTION 7 · EQUIFAX / AFP
+══════════════════════════════════════════════════════════════ -->
+<section class="bg-ink px-6 py-16 md:py-20 lg:px-8">
+  <div class="mx-auto max-w-4xl">
+    <div class="border-t border-line pt-12">
+      <p class="font-mono kicker text-xs uppercase text-gold">07 · Picking Up the Ball, Not Wanting to Play</p>
+      <h2 class="mt-4 font-display h-display text-5xl uppercase text-paper md:text-7xl">The Equifax Credit File Defamation Fail</h2>
+      <p class="mt-3 font-quote text-2xl italic text-gold md:text-3xl">Techincality Tit-for-Tat \ AFP Involvement</p>
+    </div>
+
+    <div class="mt-10 space-y-6 font-serif text-lg leading-relaxed text-muted md:text-xl">
+      <p>
+        So as is the case for a legal team that doesn't have a strong case - the DPP's Renee Spicer who decided to pursue this bullshit charge on behalf of Priscilla Ong - decided to bring to Court - as part of its file on Adam Watson - an extract of Adam's credit file - that had a default from Complete Credit Acquisitions Pty. Ltd.
+      </p>
+      <p>
+        Here is where this case gets interesting - this entire case was brought upon based on a technicality - and as Adam suspects - on behest of Priscilla Ong due to her association with this asian criminal network - that for some reason the DPP decided to jump on. But if Priscilla Ong and the DPP want to play on a technicality they also have to understand the technicality angle applies for both parties.
+      </p>
+      <p>
+        In order to bias the Judge Priscilla Ong accessed Adam's credit file and brought his default against Complete Credit Acquisitions Pty. Ltd. up - even though they have all ready withdrew this - supposedly to get his address. Now here's the problem - accessing a person's credit file without his permission is a Commonwealth Charge - so now Priscilla Ong - with her Asian spies - who weaponised the DPP - now has a problem.
+      </p>
+      <p>
+        A member of the AFP had called Mr. Watson about this matter - after it got up the chain - and heard about the credit file issue being admitted to Court - and has confirmed he will be charging Priscilla Ong for this transgression. So now the search for a technicality by Prisiclla Ong and the DPP asset that was weaponised has reversed course on her - and she is learning that the government is not her toy and is not created to be a pawn of the Chinese power.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════════
+     SECTION 8 · THE SUBPEONA
+══════════════════════════════════════════════════════════════ -->
+<section class="bg-ink px-6 py-16 md:py-20 lg:px-8">
+  <div class="mx-auto max-w-4xl">
+    <div class="border-t border-line pt-12">
+      <p class="font-mono kicker text-xs uppercase text-gold">08 · The Subpeona</p>
+      <h2 class="mt-4 font-display h-display text-5xl uppercase text-paper md:text-7xl">Nail in the Coffin and AFSA Service</h2>
+      <p class="mt-3 font-quote text-2xl italic text-gold md:text-3xl">Selective Recording Deletion</p>
+    </div>
+
+    <figure class="mt-10 rounded-lg border border-line bg-surface overflow-hidden">
+      <video controls preload="metadata" class="aspect-video w-full bg-black" src="https://sunlightquest.s3.ap-southeast-2.amazonaws.com/episode_15/priscilla_service_to_aaron.mp4"></video>
+    </figure>
+
+    <div class="mt-10 space-y-6 font-serif text-lg leading-relaxed text-muted md:text-xl">
+      <p>
+        This whole case has a problem - Priscilla Ong is trying to bring in AFSA call recordings as they relate to Samir Dhakal - who Adam Watson was in a relationship with and who has now been deported back to Nepal on character grounds by the Immigration Minister Tony Bourke (and who is featured in <a href="/" class="text-gold hover:underline">Episode 1</a> of Sunlight.Quest).
+      </p>
+    </div>
+
+    <figure class="mt-10 rounded-lg border border-line bg-surface overflow-hidden">
+      <img src="https://sunlightquest.s3.ap-southeast-2.amazonaws.com/episode_15/afsa_office_brisbane_city.jpeg" alt="Little AFSA office hidden away where I did service" class="w-full h-auto object-contain" loading="lazy" />
+      <figcaption class="border-t border-line px-4 py-3 font-mono text-xs uppercase tracking-wider text-muted">
+        Little AFSA office hidden away where I did service
+      </figcaption>
+    </figure>
+
+    <div class="mt-10 space-y-6 font-serif text-lg leading-relaxed text-muted md:text-xl">
+      <p>
+        Now I have no idea of what the relevance of this but there's a bigger issue with this - the AFSA call recordings between Priscilla Ong and Adam Watson have now mysteriously dissapeared (you know the one where she said that asians are going to take over the country because they drive shiny cars?) - and so Adam has created a subpeona and I got to be a process server to serve it to Priscilla Ong at the AFSA office (I gave it to Aaron as per the video above - where Priscilla Ong was probably hiding in the back).
+      </p>
+      <p>
+        You can see the full subpeona below - it requests not only the AFSA recordings but the call recordings in order to prove the connection between Priscilla Ong and Cheng Deng's asian network (the entire criminal network will be revealed and another case will probably start once this is finalised).
+      </p>
+    </div>
+
+    <figure class="mt-10 rounded-lg border border-line bg-surface overflow-hidden">
+      <img src="https://sunlightquest.s3.ap-southeast-2.amazonaws.com/episode_15/subpeona_front_page.jpeg" alt="the document that sent Priscilla Ong into hiding" class="w-full h-auto object-contain" loading="lazy" />
+      <figcaption class="border-t border-line px-4 py-3 font-mono text-xs uppercase tracking-wider text-muted">
+        the document that sent Priscilla Ong into hiding
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════════
+     SECTION 9 · THE POLITICAL TAUNT (CALL EXCHANGE) — UPDATED WITH ALBANESE PHOTO
 ══════════════════════════════════════════════════════════════ -->
 <section id="call-exchange" class="bg-ink px-5 md:px-10 py-16 md:py-20">
   <div class="mx-auto max-w-4xl">
     <div class="flex items-center gap-3 mb-3">
       <div class="w-4 h-px bg-gold"></div>
-      <span class="text-[0.55rem] tracking-[0.3em] uppercase text-gold">06 · The Political Taunt</span>
+      <span class="text-[0.55rem] tracking-[0.3em] uppercase text-gold">09 · The Political Taunt</span>
     </div>
     <h2 class="font-display tracking-wide leading-none mb-3" style="font-size:clamp(2.4rem,6vw,4rem)">
       Albanese Confirms Connection<br>to the Setup From the Top
@@ -576,7 +682,7 @@
 </section>
 
 <!-- ══════════════════════════════════════════════════════════════
-     SECTION 8 · POLICIES + CONTACT  (quote replaced)
+     SECTION 10 · POLICIES + CONTACT  (quote replaced)
 ══════════════════════════════════════════════════════════════ -->
 <section id="policies"
          class="border-t border-line px-6 py-20 md:py-28 lg:px-8"

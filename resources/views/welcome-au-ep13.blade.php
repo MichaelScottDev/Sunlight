@@ -62,25 +62,8 @@
 </head>
 <body class="bg-ink text-paper font-serif antialiased overflow-x-hidden">
 
-<!-- ══ UPDATE NOTIFIER · pinned top bar ══ -->
-<div data-update="ep12-v1" class="slide-down sticky top-0 z-[60] border-b border-gold/30 bg-surface">
-  <div class="mx-auto flex max-w-6xl items-center gap-4 px-5 py-2.5">
-    <span class="inline-flex shrink-0 items-center gap-2 rounded-full bg-red-deep px-2.5 py-0.5 font-mono text-[10px] uppercase tracking-widest text-paper">
-      <span class="pulse-dot h-1.5 w-1.5 rounded-full bg-paper"></span> New update
-    </span>
-    <a href="https://sunlight.quest/episode-12" class="group flex min-w-0 flex-1 items-center gap-3 font-mono text-xs text-muted hover:text-paper">
-      <span class="line-clamp-2"><span class="text-gold">Episode 12</span> — Alex Milovanov gets dumped by Keep That Pump, tries to make a comeback with a new sponsor NattyPLUS Supplements and learns consequences after knocking Mr. Watson’s food out of his mouth at KFC</span>
-      <span class="hidden shrink-0 self-center text-gold transition group-hover:translate-x-1 sm:inline">Read more →</span>
-    </a>
-    <time class="hidden shrink-0 font-mono text-[10px] uppercase tracking-wide text-muted sm:block">13 Oct 2026</time>
-    <button type="button" data-dismiss aria-label="Dismiss" class="shrink-0 text-muted transition hover:text-paper">
-      <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
-    </button>
-  </div>
-</div>
-
 <!-- ══ NAV ══ -->
-<nav class="sticky top-[52px] z-50 flex justify-between items-center px-5 py-3 bg-ink/95 backdrop-blur-md border-b border-paper/[0.06]">
+<nav class="fixed top-0 left-0 right-0 z-50 flex justify-between items-center px-5 py-3 bg-ink/95 backdrop-blur-md border-b border-paper/[0.06]">
     <div class="flex items-center gap-4">
         <a href="/" class="font-display text-2xl tracking-widest">SUNLIGHT<span class="text-hot">.QUEST</span></a>
         <span class="hidden sm:block text-[0.52rem] tracking-[0.2em] uppercase text-paper/20 border-l border-paper/10 pl-4">Investigative Vlog Series</span>
@@ -89,6 +72,8 @@
         <a href="/episode-12" class="hidden md:block text-[0.55rem] tracking-[0.2em] uppercase text-paper/35 hover:text-paper transition-colors border border-paper/15 hover:border-gold/50 px-3 py-1.5 transition-all">← Episode 12</a>
         <a href="/episode-12" title="Go to Episode 12" aria-label="Go to Episode 12" class="flex md:hidden items-center gap-1 px-2.5 h-8 border font-display text-[0.6rem] tracking-widest" style="border-color:rgba(212,167,44,0.5);color:#D4A72C">‹ EP12</a>
         <span class="text-[0.52rem] tracking-[0.18em] uppercase border px-3 py-1.5 blink" style="border-color:rgba(212,167,44,0.6);color:#D4A72C">⬤ EP.13</span>
+        <a href="/episode-14" class="hidden md:block text-[0.55rem] tracking-[0.2em] uppercase text-paper/35 hover:text-paper transition-colors border border-paper/15 hover:border-gold/50 px-3 py-1.5 transition-all">Episode 14 →</a>
+        <a href="/episode-14" title="Go to Episode 14" aria-label="Go to Episode 14" class="flex md:hidden items-center gap-1 px-2.5 h-8 border font-display text-[0.6rem] tracking-widest" style="border-color:rgba(212,167,44,0.5);color:#D4A72C">EP14 ›</a>
     </div>
 </nav>
 
@@ -1331,6 +1316,7 @@
         <a href="/episode-11" class="text-[0.52rem] tracking-[0.14em] uppercase text-paper/15 hover:text-paper/40 transition-colors">Episode 11</a>
         <a href="/episode-12" class="text-[0.52rem] tracking-[0.14em] uppercase text-paper/15 hover:text-paper/40 transition-colors">Episode 12</a>
         <a href="/episode-13" class="text-[0.52rem] tracking-[0.14em] uppercase text-gold/40 hover:text-gold transition-colors">Episode 13</a>
+        <a href="/episode-14" class="text-[0.52rem] tracking-[0.14em] uppercase text-paper/15 hover:text-paper/40 transition-colors">Episode 14</a>
     </div>
 </footer>
 

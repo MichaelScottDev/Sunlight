@@ -64,6 +64,14 @@ Route::get('/episode-13', function () {
     return view('welcome-au-ep13');
 });
 
+Route::get('/episode-14', function () {
+    return view('welcome-au-ep14');
+});
+
+Route::get('/episode-15', function () {
+    return view('welcome-au-ep15');
+});
+
 // Pamphlet shorthands: /ep5 -> /episode-5, etc.
 // Redirects to the full URL so there's one canonical address per episode.
 // Works automatically for future episodes as soon as their view exists.
